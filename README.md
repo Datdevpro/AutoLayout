@@ -21,6 +21,12 @@ Lưu và khôi phục chính xác vị trí, kích thước và thứ tự cửa
   <img src="https://img.shields.io/badge/⬇%20Tải%20về%20AutoLayout%20v0.3.0%20(Windows%20x64)-18181b?style=for-the-badge" alt="Download AutoLayout for Windows" />
 </a>
 
+<br />
+
+<p align="center">
+  <img src="docs/assets/demo.gif" alt="AutoLayout v0.3 Demo" width="840" />
+</p>
+
 </div>
 
 ---

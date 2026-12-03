@@ -4,7 +4,7 @@
 
 # AutoLayout
 
-**Minimalist Desktop Window Layout Manager for Windows**
+**Minimalist Desktop Window Automatical-Layout Manager for Windows**
 
 Lưu và khôi phục chính xác vị trí, kích thước và thứ tự cửa sổ làm việc trên Windows chỉ với **1 cú click** hoặc **1 phím tắt**.  
 100% cục bộ · Không tài khoản · Không cloud · Không telemetry · Khít sát từng pixel (không hở viền 14px).
@@ -12,6 +12,8 @@ Lưu và khôi phục chính xác vị trí, kích thước và thứ tự cửa
 [![Latest Release](https://img.shields.io/badge/version-v0.3.0-18181b?style=flat-square)](https://github.com/Datdevpro/AutoLayout/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20(x64)-0078d4?style=flat-square&logo=windows)](https://github.com/Datdevpro/AutoLayout/releases/latest)
 [![Portable](https://img.shields.io/badge/portable-~3.6%20MB-10b981?style=flat-square)](https://github.com/Datdevpro/AutoLayout/releases/latest)
+[![Tauri](https://img.shields.io/badge/Tauri-v2-24c8db?style=flat-square&logo=tauri)](https://v2.tauri.app/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a?style=flat-square)](LICENSE)
 
 <br />
 
